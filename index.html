@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HK TC Signal Dashboard · 香港热带气旋信号面板</title>
+    <meta
+      name="description"
+      content="Academic demo: how Hong Kong tourist attractions respond to Tropical Cyclone Warning Signals T1–T10."
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22">
+            <path
+              d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 4a6 6 0 0 1 6 6 6 6 0 0 1-12 0 6 6 0 0 1 6-6z"
+              fill="currentColor"
+            />
+            <circle cx="12" cy="12" r="2" fill="currentColor" />
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">Hong Kong TC Signal Dashboard</div>
+          <div class="brand-sub">香港热带气旋信号 · 景点应对一览</div>
+        </div>
+      </div>
+      <nav class="topnav">
+        <a href="#about">About</a>
+        <a
+          href="https://www.hko.gov.hk/en/wservice/warning/warninge.htm"
+          target="_blank"
+          rel="noopener"
+          >HKO Warnings ↗</a
+        >
+      </nav>
+    </header>
+
+    <main class="grid">
+      <!-- Q1: Signal selector -->
+      <section class="card" id="q1" aria-labelledby="q1-title">
+        <div class="card-bar"><h2 id="q1-title">HK TC Warning Signal</h2></div>
+        <div class="card-body">
+          <p class="hint">
+            选择当前生效的热带气旋警告信号，下方三个面板将同步更新。
+          </p>
+          <div class="signal-tabs" role="tablist" aria-label="TC signal level">
+            <button class="sig-btn" data-signal="T1" role="tab">
+              <span class="sig-icon t1" aria-hidden="true">
+                <!-- T1 standby — circular bar -->
+                <svg viewBox="0 0 40 40" width="40" height="40">
+                  <rect x="6" y="17" width="28" height="6" fill="currentColor" />
+                </svg>
+              </span>
+              <span class="sig-label">T1</span>
+              <span class="sig-name">Standby Signal</span>
+            </button>
+            <button class="sig-btn" data-signal="T3" role="tab">
+              <span class="sig-icon t3" aria-hidden="true">
+                <svg viewBox="0 0 40 40" width="40" height="40">
+                  <polygon points="20,6 34,30 6,30" fill="currentColor" />
+                </svg>
+              </span>
+              <span class="sig-label">T3</span>
+              <span class="sig-name">Strong Wind</span>
+            </button>
+            <button class="sig-btn" data-signal="T8" role="tab">
+              <span class="sig-icon t8" aria-hidden="true">
+                <svg viewBox="0 0 40 40" width="40" height="40">
+                  <polygon points="6,6 34,6 20,30" fill="currentColor" />
+                </svg>
+              </span>
+              <span class="sig-label">T8</span>
+              <span class="sig-name">Gale / Storm</span>
+            </button>
+            <button class="sig-btn" data-signal="T9" role="tab">
+              <span class="sig-icon t9" aria-hidden="true">
+                <svg viewBox="0 0 40 40" width="40" height="40">
+                  <polygon points="20,6 34,20 20,34 6,20" fill="currentColor" />
+                </svg>
+              </span>
+              <span class="sig-label">T9</span>
+              <span class="sig-name">Increasing Gale</span>
+            </button>
+            <button class="sig-btn" data-signal="T10" role="tab">
+              <span class="sig-icon t10" aria-hidden="true">
+                <svg viewBox="0 0 40 40" width="40" height="40">
+                  <line
+                    x1="8"
+                    y1="8"
+                    x2="32"
+                    y2="32"
+                    stroke="currentColor"
+                    stroke-width="6"
+                    stroke-linecap="round"
+                  />
+                  <line
+                    x1="32"
+                    y1="8"
+                    x2="8"
+                    y2="32"
+                    stroke="currentColor"
+                    stroke-width="6"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+              <span class="sig-label">T10</span>
+              <span class="sig-name">Hurricane</span>
+            </button>
+          </div>
+          <div class="legend">
+            <span class="legend-title">Status legend ·</span>
+            <span class="dot open"></span> Open
+            <span class="dot outdoor"></span> Outdoor suspended
+            <span class="dot closing"></span> Closing
+            <span class="dot closed"></span> Closed
+          </div>
+        </div>
+      </section>
+
+      <!-- Q2: Map -->
+      <section class="card" id="q2" aria-labelledby="q2-title">
+        <div class="card-bar">
+          <h2 id="q2-title">GIS Visualization</h2>
+          <span class="bar-sub" id="q2-sub">— signal: T1</span>
+        </div>
+        <div class="card-body no-pad">
+          <div id="map" role="region" aria-label="Map of Hong Kong attractions"></div>
+        </div>
+      </section>
+
+      <!-- Q3: Arrangement -->
+      <section class="card" id="q3" aria-labelledby="q3-title">
+        <div class="card-bar">
+          <h2 id="q3-title">Attraction Arrangement</h2>
+          <span class="bar-sub" id="q3-sub">— signal: T1</span>
+        </div>
+        <div class="card-body">
+          <div id="arrangement-list"></div>
+        </div>
+      </section>
+
+      <!-- Q4: Pictures -->
+      <section class="card" id="q4" aria-labelledby="q4-title">
+        <div class="card-bar">
+          <h2 id="q4-title">Reference Real-Scene Pictures</h2>
+          <span class="bar-sub" id="q4-sub"></span>
+        </div>
+        <div class="card-body">
+          <div class="carousel">
+            <button class="car-nav prev" aria-label="Previous">‹</button>
+            <div id="carousel-stage" class="car-stage" aria-live="polite"></div>
+            <button class="car-nav next" aria-label="Next">›</button>
+          </div>
+          <div id="carousel-meta" class="car-meta"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="about" class="footer">
+      <div>
+        <strong>Academic demo</strong> · Data: 8 attractions × T1/T3/T8/T9/T10
+        from official operator pages (see CSV "Source" column). Images fetched
+        live from Wikipedia REST API with attribution. Basemap © OpenStreetMap
+        contributors, tiles © CartoDB.
+      </div>
+      <div>
+        Source ·
+        <a
+          href="https://github.com/"
+          id="repo-link"
+          target="_blank"
+          rel="noopener"
+          >GitHub repository ↗</a
+        >
+      </div>
+    </footer>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      crossorigin=""
+    ></script>
+    <script src="assets/js/main.js" type="module"></script>
+  </body>
+</html>

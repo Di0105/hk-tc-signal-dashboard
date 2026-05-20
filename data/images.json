@@ -1,0 +1,12 @@
+{
+  "_comment": "Each attraction id maps to one or more Wikipedia article slugs (English). The frontend fetches https://en.wikipedia.org/api/rest_v1/page/summary/{slug} at runtime to obtain a thumbnail + description with attribution. This avoids shipping copyrighted images in the repo.",
+  "_license_note": "Images served from Wikipedia/Wikimedia are CC BY-SA or public domain. The page summary response includes the license/attribution metadata; we display the source link beside each image.",
+  "disneyland": ["Hong_Kong_Disneyland", "Sleeping_Beauty_Castle_(Hong_Kong)"],
+  "ocean_park": ["Ocean_Park_Hong_Kong"],
+  "water_world": ["Water_World_Ocean_Park"],
+  "peak_tram": ["Peak_Tram", "Sky_Terrace_428"],
+  "palace_museum": ["Hong_Kong_Palace_Museum"],
+  "museum_of_art": ["Hong_Kong_Museum_of_Art"],
+  "madame_tussauds": ["Madame_Tussauds_Hong_Kong"],
+  "aqua_luna": ["Aqua_Luna_(ship)"]
+}
