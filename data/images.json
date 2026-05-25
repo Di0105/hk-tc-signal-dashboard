@@ -1,12 +1,16 @@
 {
-  "_comment": "Each attraction id maps to one or more Wikipedia article slugs (English). The frontend fetches https://en.wikipedia.org/api/rest_v1/page/summary/{slug} at runtime to obtain a thumbnail + description with attribution. This avoids shipping copyrighted images in the repo.",
-  "_license_note": "Images served from Wikipedia/Wikimedia are CC BY-SA or public domain. The page summary response includes the license/attribution metadata; we display the source link beside each image.",
-  "disneyland": ["Hong_Kong_Disneyland", "Sleeping_Beauty_Castle_(Hong_Kong)"],
+  "_comment": "Each attraction id maps to one or more Wikipedia article slugs (English). The frontend fetches /page/summary/{slug} first; if its lead image is missing or filtered (SVG/logo/wordmark/icon/flag/coat_of_arms), it falls back to /page/media-list/{slug} and picks the first real photo. This guarantees every attraction surfaces at least one real-scene image while avoiding shipping copyrighted files in the repo.",
+  "_license_note": "Images served from Wikipedia/Wikimedia are CC BY-SA or public domain. Source link beside each image points to the originating Wikipedia article so attribution and license can be inspected by the user.",
+  "disneyland": ["Hong_Kong_Disneyland_Resort", "Hong_Kong_Disneyland"],
   "ocean_park": ["Ocean_Park_Hong_Kong"],
-  "water_world": ["Water_World_Ocean_Park"],
-  "peak_tram": ["Peak_Tram", "Sky_Terrace_428"],
-  "palace_museum": ["Hong_Kong_Palace_Museum"],
+  "water_world": ["Water_World_Ocean_Park", "Ocean_Park_Hong_Kong"],
+  "peak_tram": ["Peak_Tram", "Peak_Tower"],
+  "palace_museum": ["Hong_Kong_Palace_Museum", "West_Kowloon_Cultural_District"],
   "museum_of_art": ["Hong_Kong_Museum_of_Art"],
-  "madame_tussauds": ["Madame_Tussauds_Hong_Kong"],
-  "aqua_luna": ["Aqua_Luna_(ship)"]
+  "madame_tussauds": ["Madame_Tussauds_Hong_Kong", "Peak_Tower"],
+  "aqua_luna": ["Aqua_Luna", "Victoria_Harbour"],
+  "science_museum": ["Hong_Kong_Science_Museum"],
+  "history_museum": ["Hong_Kong_Museum_of_History"],
+  "heritage_museum": ["Hong_Kong_Heritage_Museum"],
+  "star_ferry_attraction": ["Star_Ferry", "Victoria_Harbour"]
 }

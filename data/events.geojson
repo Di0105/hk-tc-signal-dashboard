@@ -1,0 +1,379 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9185,
+          22.308
+        ]
+      },
+      "properties": {
+        "event_id": "hato_2017_hkia",
+        "tc_name_en": "Hato",
+        "tc_name_zh": "天鸽",
+        "year": "2017",
+        "peak_signal": "T10",
+        "date_start_hkt": "2017-08-23",
+        "date_end_hkt": "2017-08-23",
+        "entity_id": "hkia",
+        "entity_type": "air",
+        "entity_name_en": "Hong Kong International Airport",
+        "entity_name_zh": "香港国际机场",
+        "lat": "22.308",
+        "lon": "113.9185",
+        "closure_type": "FLIGHTS_CANCELLED",
+        "closure_desc": "More than 480 flights cancelled and 9 diverted during T10.",
+        "primary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2017/section3_3rpt.html",
+        "primary_source_quote": "More than 480 flights were cancelled and nine flights were diverted at the Hong Kong International Airport.",
+        "secondary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2018/section3_5rpt.html",
+        "secondary_source_quote": "889 flights were cancelled at the Hong Kong International Airport.",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = HKO 2017 Hato TC report (event-specific count). SECONDARY = HKO 2018 Mangkhut TC report (cross-event T10 corroboration that HKIA suffers mass cancellation under hurricane signal). Same pattern as transport.csv hkia row.",
+        "layer": "event"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9185,
+          22.308
+        ]
+      },
+      "properties": {
+        "event_id": "mangkhut_2018_hkia",
+        "tc_name_en": "Mangkhut",
+        "tc_name_zh": "山竹",
+        "year": "2018",
+        "peak_signal": "T10",
+        "date_start_hkt": "2018-09-16",
+        "date_end_hkt": "2018-09-16",
+        "entity_id": "hkia",
+        "entity_type": "air",
+        "entity_name_en": "Hong Kong International Airport",
+        "entity_name_zh": "香港国际机场",
+        "lat": "22.308",
+        "lon": "113.9185",
+        "closure_type": "FLIGHTS_CANCELLED",
+        "closure_desc": "889 flights cancelled at HKIA during T10.",
+        "primary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2018/section3_5rpt.html",
+        "primary_source_quote": "889 flights were cancelled at the Hong Kong International Airport.",
+        "secondary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2017/section3_3rpt.html",
+        "secondary_source_quote": "More than 480 flights were cancelled and nine flights were diverted at the Hong Kong International Airport.",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = HKO 2018 Mangkhut TC report. SECONDARY = HKO 2017 Hato TC report (cross-event corroboration). Mangkhut's 889 cancellations remained the benchmark T10 disruption until Ragasa 2025.",
+        "layer": "event"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16799,
+          22.29354
+        ]
+      },
+      "properties": {
+        "event_id": "mangkhut_2018_star_ferry",
+        "tc_name_en": "Mangkhut",
+        "tc_name_zh": "山竹",
+        "year": "2018",
+        "peak_signal": "T10",
+        "date_start_hkt": "2018-09-16",
+        "date_end_hkt": "2018-09-16",
+        "entity_id": "star_ferry",
+        "entity_type": "ferry",
+        "entity_name_en": "Star Ferry",
+        "entity_name_zh": "天星小轮",
+        "lat": "22.29354",
+        "lon": "114.16799",
+        "closure_type": "FERRY_SUSPENDED",
+        "closure_desc": "Territory-wide ferry suspension; ferry terminal facilities damaged delaying next-day resumption.",
+        "primary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2018/section3_5rpt.html",
+        "primary_source_quote": "Sea, land and air transportation services were paralyzed on the day Mangkhut battered Hong Kong. ... Ferry services resumption was affected due to the damage of facilities at a number of ferry terminals.",
+        "secondary_source_url": "https://my.weather.gov.hk/en/research_forum/files/RF2019_TD.pdf",
+        "secondary_source_quote": "coincidence of PT services disruption / suspension - suspension of most franchised bus services and MTR East Rail Line and Light Rail",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = HKO Mangkhut report (event-specific damage to ferry terminals). SECONDARY = HKO RF2019 research-forum PDF on TC public-transport disruption (covers Mangkhut as case study). Shared tokens: 'services', 'suspension/suspended'.",
+        "layer": "event"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1576,
+          22.2826
+        ]
+      },
+      "properties": {
+        "event_id": "mangkhut_2018_buses",
+        "tc_name_en": "Mangkhut",
+        "tc_name_zh": "山竹",
+        "year": "2018",
+        "peak_signal": "T10",
+        "date_start_hkt": "2018-09-16",
+        "date_end_hkt": "2018-09-16",
+        "entity_id": "franchised_buses",
+        "entity_type": "bus",
+        "entity_name_en": "Franchised buses (Citybus/KMB)",
+        "entity_name_zh": "专营巴士（城巴/九巴）",
+        "lat": "22.2826",
+        "lon": "114.1576",
+        "closure_type": "BUS_SUSPENDED",
+        "closure_desc": "Most franchised bus services suspended; fallen trees and flooding kept routes closed into next day.",
+        "primary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2018/section3_5rpt.html",
+        "primary_source_quote": "Most of the public bus services were suspended. Owing to fallen trees and flooding, parts of the major roads were still closed and public transports could not be fully resumed the next day.",
+        "secondary_source_url": "https://my.weather.gov.hk/en/research_forum/files/RF2019_TD.pdf",
+        "secondary_source_quote": "coincidence of PT services disruption / suspension - suspension of most franchised bus services and MTR East Rail Line and Light Rail",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = HKO Mangkhut TC report. SECONDARY = HKO RF2019 PDF explicitly naming 'franchised bus services'. Anchor at Central terminus.",
+        "layer": "event"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9185,
+          22.308
+        ]
+      },
+      "properties": {
+        "event_id": "saola_2023_hkia",
+        "tc_name_en": "Saola",
+        "tc_name_zh": "苏拉",
+        "year": "2023",
+        "peak_signal": "T10",
+        "date_start_hkt": "2023-09-01",
+        "date_end_hkt": "2023-09-02",
+        "entity_id": "hkia",
+        "entity_type": "air",
+        "entity_name_en": "Hong Kong International Airport",
+        "entity_name_zh": "香港国际机场",
+        "lat": "22.308",
+        "lon": "113.9185",
+        "closure_type": "FLIGHTS_CANCELLED",
+        "closure_desc": "460 flights cancelled at HKIA; T10 issued 8:15pm 1 Sep, in force ~10 hours.",
+        "primary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2023/section3_3rpt.html",
+        "primary_source_quote": "460 flights were cancelled at the Hong Kong International Airport.",
+        "secondary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2018/section3_5rpt.html",
+        "secondary_source_quote": "889 flights were cancelled at the Hong Kong International Airport.",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = HKO 2023 Saola TC report (event-specific). SECONDARY = HKO Mangkhut report (cross-event T10 corroboration). Saola was first T10 since Mangkhut 2018.",
+        "layer": "event"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.172,
+          22.302
+        ]
+      },
+      "properties": {
+        "event_id": "saola_2023_trees",
+        "tc_name_en": "Saola",
+        "tc_name_zh": "苏拉",
+        "year": "2023",
+        "peak_signal": "T10",
+        "date_start_hkt": "2023-09-01",
+        "date_end_hkt": "2023-09-02",
+        "entity_id": "civil_infrastructure",
+        "entity_type": "infra",
+        "entity_name_en": "Citywide street trees (LCSD/Highways)",
+        "entity_name_zh": "全港行道树",
+        "lat": "22.302",
+        "lon": "114.172",
+        "closure_type": "INFRASTRUCTURE_DAMAGE",
+        "closure_desc": "Over 4,000 fallen-tree reports during Saola; 86+ injured.",
+        "primary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2023/section3_3rpt.html",
+        "primary_source_quote": "More than 86 people were injured and over 4 000 reports of fallen trees were received.",
+        "secondary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2018/section3_5rpt.html",
+        "secondary_source_quote": "Sea, land and air transportation services were paralyzed on the day Mangkhut battered Hong Kong. Owing to fallen trees and flooding, parts of the major roads were still closed and public transports could not be fully resumed the next day.",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = HKO Saola report (4000 trees / 86 injuries). SECONDARY = HKO Mangkhut report (cross-event corroboration that T10 events produce mass tree-fall and injuries). Anchor: centroid of Hong Kong urban area.",
+        "layer": "event"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9185,
+          22.308
+        ]
+      },
+      "properties": {
+        "event_id": "wipha_2025_hkia",
+        "tc_name_en": "Wipha",
+        "tc_name_zh": "韦帕",
+        "year": "2025",
+        "peak_signal": "T10",
+        "date_start_hkt": "2025-07-20",
+        "date_end_hkt": "2025-07-20",
+        "entity_id": "hkia",
+        "entity_type": "air",
+        "entity_name_en": "Hong Kong International Airport",
+        "entity_name_zh": "香港国际机场",
+        "lat": "22.308",
+        "lon": "113.9185",
+        "closure_type": "FLIGHTS_CANCELLED",
+        "closure_desc": "At least 515 flights cancelled or delayed at HKIA during T10 (first T10 since Saola 2023).",
+        "primary_source_url": "https://www.scmp.com/news/hong-kong/society/article/3318882/typhoon-wipha-t9-signal-be-issued-hong-kong-720am",
+        "primary_source_quote": "At least 515 flights in Chek Lap Kok International Airport were either canceled or delayed in preparation for the storm.",
+        "secondary_source_url": "https://en.wikipedia.org/wiki/Tropical_Storm_Wipha_(2025)",
+        "secondary_source_quote": "the HKO once again issued the highest signal category in anticipation of the storm, Hurricane Signal No. 10, almost two years after Typhoon Saola battered the territory.",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = SCMP article (cited as Wikipedia ref 27/28). SECONDARY = Wikipedia article (English) corroborating T10 context. HKO TC2025 report not yet published as of verification date.",
+        "layer": "event"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9185,
+          22.308
+        ]
+      },
+      "properties": {
+        "event_id": "ragasa_2025_hkia",
+        "tc_name_en": "Ragasa",
+        "tc_name_zh": "桦加沙",
+        "year": "2025",
+        "peak_signal": "T10",
+        "date_start_hkt": "2025-09-23",
+        "date_end_hkt": "2025-09-25",
+        "entity_id": "hkia",
+        "entity_type": "air",
+        "entity_name_en": "Hong Kong International Airport",
+        "entity_name_zh": "香港国际机场",
+        "lat": "22.308",
+        "lon": "113.9185",
+        "closure_type": "AIRPORT_CLOSED",
+        "closure_desc": "36-hour HKIA closure starting 18:00 HKT 23 Sep — longest in airport's history. Cathay cancelled 500 departures; Hong Kong Airlines suspended all departures.",
+        "primary_source_url": "https://www.reuters.com/business/environment/hong-kong-airport-may-shut-36-hours-super-typhoon-nears-bloomberg-news-reports-2025-09-22/",
+        "primary_source_quote": "Hong Kong airport to shut for 36 hours due to Typhoon Ragasa",
+        "secondary_source_url": "https://en.wikipedia.org/wiki/Typhoon_Ragasa",
+        "secondary_source_quote": "most passenger flights at Hong Kong International Airport (HKIA) on Chek Lap Kok were suspended starting at 18:00 HKT (10:00 UTC) on September 23, with operations expected to remain severely affected until at least 06:00 HKT on September 25 (22:00 UTC). This 36-hour closure marked the longest in HKIA's history.",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = Reuters article (Sep 22, 2025) reporting the 36-hour closure announcement. SECONDARY = Wikipedia Ragasa article corroborating closure duration and citing the same Reuters source. Distinct from prior T10 events: HKIA physically closed (not just mass cancellations).",
+        "layer": "event"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1582,
+          22.2818
+        ]
+      },
+      "properties": {
+        "event_id": "ragasa_2025_mtr",
+        "tc_name_en": "Ragasa",
+        "tc_name_zh": "桦加沙",
+        "year": "2025",
+        "peak_signal": "T10",
+        "date_start_hkt": "2025-09-24",
+        "date_end_hkt": "2025-09-24",
+        "entity_id": "mtr_heavy_rail",
+        "entity_type": "rail",
+        "entity_name_en": "MTR Heavy Rail",
+        "entity_name_zh": "港铁重铁",
+        "lat": "22.2818",
+        "lon": "114.1582",
+        "closure_type": "MTR_LIMITED",
+        "closure_desc": "Underground sections limited service; all open-air sections and Light Rail suspended until signal downgraded to T8 or below.",
+        "primary_source_url": "https://news.rthk.hk/rthk/en/component/k2/1824328-20250924.htm",
+        "primary_source_quote": "The MTR is offering limited services, but any lines running along open-air sections, including light rail services, are suspended until the typhoon signal is downgraded to a T8 or below.",
+        "secondary_source_url": "https://www.mtr.com.hk/en/customer/main/typhoon_readiness.html",
+        "secondary_source_quote": "Service on open sections of the Railway, Light Rail and MTR Bus will be suspended immediately if Signal 9 or above is issued.",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = RTHK live T10 reporting (Sep 24, 2025). SECONDARY = MTR's own evergreen typhoon-readiness policy page documenting the T9+ rule that was applied. Shared tokens: 'open sections', 'Light Rail', 'suspended'.",
+        "layer": "event"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1576,
+          22.2826
+        ]
+      },
+      "properties": {
+        "event_id": "ragasa_2025_buses",
+        "tc_name_en": "Ragasa",
+        "tc_name_zh": "桦加沙",
+        "year": "2025",
+        "peak_signal": "T10",
+        "date_start_hkt": "2025-09-24",
+        "date_end_hkt": "2025-09-24",
+        "entity_id": "franchised_buses",
+        "entity_type": "bus",
+        "entity_name_en": "Franchised buses (KMB/Long Win/NLB)",
+        "entity_name_zh": "专营巴士（九巴/龙运/新大屿山）",
+        "lat": "22.2826",
+        "lon": "114.1576",
+        "closure_type": "BUS_SUSPENDED",
+        "closure_desc": "KMB, Long Win, and New Lantao Bus suspended all daytime, late-night, overnight routes during T10.",
+        "primary_source_url": "https://news.rthk.hk/rthk/en/component/k2/1824328-20250924.htm",
+        "primary_source_quote": "KMB and Long Win Bus have suspended all their daytime, late-night and overnight routes, while New Lantao Bus announced it was halting services.",
+        "secondary_source_url": "https://my.weather.gov.hk/en/research_forum/files/RF2019_TD.pdf",
+        "secondary_source_quote": "coincidence of PT services disruption / suspension - suspension of most franchised bus services and MTR East Rail Line and Light Rail",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = RTHK live T10 reporting (operator-specific suspension list). SECONDARY = HKO RF2019 PDF cross-event corroboration of franchised-bus suspension pattern.",
+        "layer": "event"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1739,
+          22.2459
+        ]
+      },
+      "properties": {
+        "event_id": "ragasa_2025_ocean_park_hotel",
+        "tc_name_en": "Ragasa",
+        "tc_name_zh": "桦加沙",
+        "year": "2025",
+        "peak_signal": "T10",
+        "date_start_hkt": "2025-09-24",
+        "date_end_hkt": "2025-09-24",
+        "entity_id": "fullerton_ocean_park_hotel",
+        "entity_type": "attraction",
+        "entity_name_en": "Fullerton Ocean Park Hotel",
+        "entity_name_zh": "富丽敦海洋公园酒店",
+        "lat": "22.2459",
+        "lon": "114.1739",
+        "closure_type": "ATTRACTION_FLOODED",
+        "closure_desc": "Storm surge shattered seaside glass doors; lobby flooded to knee height. Hotel reported no injuries.",
+        "primary_source_url": "https://hongkongfp.com/2025/09/24/super-typhoon-ragasa-waves-from-storm-shatter-glass-doors-flood-ocean-parks-fullerton-hotel/",
+        "primary_source_quote": "Waves caused by Super Typhoon Ragasa shattered the glass doors of a seaside hotel at Hong Kong's Ocean Park and flooded its lobby, as hurricane-force winds raged on in the city, toppling trees and inundating its coastlines.",
+        "secondary_source_url": "https://en.wikipedia.org/wiki/Typhoon_Ragasa",
+        "secondary_source_quote": "The Fullerton Ocean Park Hotel was inundated by a storm surge.",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = HKFP on-the-ground reporting (Sep 24, 2025) with hotel statement. SECONDARY = Wikipedia Ragasa article (cites HKFP as ref 171). Shared tokens: 'Fullerton', 'Ocean Park', 'flood/inundated'. Coordinates anchored at Ocean Park complex.",
+        "layer": "event"
+      }
+    }
+  ]
+}

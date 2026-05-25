@@ -1,0 +1,218 @@
+{
+  "type": "FeatureCollection",
+  "_meta": {
+    "purpose": "Simplified MTR + Star Ferry route geometry for the Q2 map. Each LineString is tagged with segment_type so the frontend can apply the per-signal status keywords from data/transport.csv (mtr_heavy_rail row, star_ferry row).",
+    "segment_type_values": {
+      "underground": "MTR heavy rail tunnel section — T8+: limited service (CLOSING); never fully suspended per MTR T9/T10 row.",
+      "outdoor_rail": "MTR heavy rail above-ground / elevated / cross-harbour bridge section — T8: limited; T9/T10: suspended (CLOSED) per MTR row.",
+      "outdoor_lrt": "Light Rail / Disneyland Resort Line / Airport Express — operator publishes these are suspended together with open-section heavy rail at T9+.",
+      "ferry": "Star Ferry harbour crossing — T8+: suspended per operator's Special Announcement."
+    },
+    "source_pinned_in": "data/transport.csv mtr_heavy_rail and star_ferry rows (already verified)",
+    "geometry_note": "Coordinates are schematic station-anchored, not survey-accurate alignment. Latitude/longitude rounded to ~5 decimal places.",
+    "verified_date": "2026-05-25"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "mtr_tsuen_wan",
+        "line_name_en": "Tsuen Wan Line",
+        "line_name_zh": "荃湾綫",
+        "operator_id": "mtr_heavy_rail",
+        "segment_type": "underground",
+        "note": "Entire alignment in tunnel."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.117, 22.371], [114.125, 22.371], [114.131, 22.363],
+          [114.128, 22.357], [114.126, 22.348], [114.137, 22.339],
+          [114.148, 22.337], [114.157, 22.336], [114.162, 22.331],
+          [114.168, 22.325], [114.169, 22.319], [114.171, 22.313],
+          [114.171, 22.305], [114.172, 22.298], [114.165, 22.279],
+          [114.158, 22.282]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "mtr_island",
+        "line_name_en": "Island Line",
+        "line_name_zh": "港岛綫",
+        "operator_id": "mtr_heavy_rail",
+        "segment_type": "underground"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.129, 22.281], [114.135, 22.284], [114.143, 22.286],
+          [114.152, 22.287], [114.158, 22.282], [114.165, 22.279],
+          [114.173, 22.278], [114.183, 22.280], [114.192, 22.282],
+          [114.194, 22.288], [114.200, 22.291], [114.210, 22.288],
+          [114.216, 22.285], [114.222, 22.282], [114.229, 22.279],
+          [114.240, 22.277], [114.236, 22.265]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "mtr_east_rail_south",
+        "line_name_en": "East Rail Line (cross-harbour underground)",
+        "line_name_zh": "东铁綫（过海段，地下）",
+        "operator_id": "mtr_heavy_rail",
+        "segment_type": "underground",
+        "note": "Admiralty - Exhibition Centre - Hung Hom - Mong Kok East cross-harbour cable-tunnel section."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.165, 22.279], [114.178, 22.281], [114.181, 22.303],
+          [114.173, 22.321]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "mtr_east_rail_north",
+        "line_name_en": "East Rail Line (Mong Kok East - Lo Wu, at-grade)",
+        "line_name_zh": "东铁綫（旺角东至罗湖，露天段）",
+        "operator_id": "mtr_heavy_rail",
+        "segment_type": "outdoor_rail",
+        "note": "Predominantly at-grade north of Mong Kok East. Cited in HKO RF2019 paper as the MTR line that suspended during Mangkhut 2018 T8."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.173, 22.321], [114.176, 22.337], [114.180, 22.377],
+          [114.187, 22.382], [114.198, 22.395], [114.210, 22.413],
+          [114.165, 22.444], [114.162, 22.451], [114.139, 22.492],
+          [114.127, 22.501], [114.114, 22.527]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "mtr_tung_chung_south",
+        "line_name_en": "Tung Chung Line (HK - Nam Cheong, underground)",
+        "line_name_zh": "东涌綫（香港至南昌，地下段）",
+        "operator_id": "mtr_heavy_rail",
+        "segment_type": "underground"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.159, 22.285], [114.162, 22.305], [114.160, 22.318],
+          [114.154, 22.327]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "mtr_tung_chung_north",
+        "line_name_en": "Tung Chung Line (Nam Cheong - Tung Chung, outdoor)",
+        "line_name_zh": "东涌綫（南昌至东涌，露天段）",
+        "operator_id": "mtr_heavy_rail",
+        "segment_type": "outdoor_rail",
+        "note": "Crosses Tsing Ma / Lantau Link bridges; explicitly fits MTR T9/T10 'open sections immediately suspended' rule."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.154, 22.327], [114.126, 22.348], [114.107, 22.358],
+          [114.030, 22.332], [114.004, 22.288]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "mtr_airport_express",
+        "line_name_en": "Airport Express",
+        "line_name_zh": "机场快綫",
+        "operator_id": "mtr_heavy_rail",
+        "segment_type": "outdoor_lrt",
+        "note": "Same physical alignment as Tung Chung Line west of Olympic; predominantly above-ground / bridges."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.159, 22.285], [114.162, 22.305], [114.107, 22.358],
+          [113.935, 22.316], [113.940, 22.322]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "mtr_disneyland_resort",
+        "line_name_en": "Disneyland Resort Line",
+        "line_name_zh": "迪士尼綫",
+        "operator_id": "mtr_heavy_rail",
+        "segment_type": "outdoor_lrt",
+        "note": "Short elevated shuttle Sunny Bay - Disneyland Resort; entirely exposed."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.030, 22.332], [114.045, 22.314]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "mtr_light_rail",
+        "line_name_en": "Light Rail (Tuen Mun - Yuen Long backbone)",
+        "line_name_zh": "轻铁（屯门至元朗主干，简化）",
+        "operator_id": "mtr_heavy_rail",
+        "segment_type": "outdoor_lrt",
+        "note": "MTR T9/T10 row explicitly names 'Light Rail' open-section service as immediately suspended."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [113.973, 22.395], [113.974, 22.391], [113.982, 22.412],
+          [114.005, 22.450], [114.034, 22.444]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "star_ferry_tst_central",
+        "line_name_en": "Star Ferry: Tsim Sha Tsui - Central",
+        "line_name_zh": "天星小轮：尖沙咀 - 中环",
+        "operator_id": "star_ferry",
+        "segment_type": "ferry"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.168, 22.294], [114.157, 22.288]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line_id": "star_ferry_tst_wanchai",
+        "line_name_en": "Star Ferry: Tsim Sha Tsui - Wan Chai",
+        "line_name_zh": "天星小轮：尖沙咀 - 湾仔",
+        "operator_id": "star_ferry",
+        "segment_type": "ferry"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [114.168, 22.294], [114.180, 22.282]
+        ]
+      }
+    }
+  ]
+}

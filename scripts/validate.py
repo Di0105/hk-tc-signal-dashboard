@@ -1,10 +1,10 @@
 """Validate data + page integrity before publishing.
 
 Checks:
-  1. signals.csv has exactly 8 attractions and the expected columns.
+  1. signals.csv has exactly 12 attractions and the expected columns.
   2. coords.csv covers every attraction and all coordinates fall within
      the Hong Kong bounding box.
-  3. attractions.geojson exists, has 8 features, every feature has
+  3. attractions.geojson exists, has 12 features, every feature has
      status[T1|T3|T8|T9|T10] in the allowed code set.
   4. images.json maps every attraction id to at least one Wikipedia slug.
   5. Required static files (index.html, CSS, JS) exist and are non-empty.
@@ -34,8 +34,8 @@ def check_csv() -> set[str]:
     p = ROOT / "data" / "signals.csv"
     with p.open(encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
-    if len(rows) != 8:
-        err(f"signals.csv: expected 8 rows, got {len(rows)}")
+    if len(rows) != 12:
+        err(f"signals.csv: expected 12 rows, got {len(rows)}")
     required = {"Attraction", *SIGNALS, "Notes", "Source"}
     missing = required - set(rows[0].keys()) if rows else required
     if missing:
@@ -67,8 +67,8 @@ def check_geojson(names: set[str]) -> None:
         return
     d = json.loads(p.read_text(encoding="utf-8"))
     feats = d.get("features", [])
-    if len(feats) != 8:
-        err(f"attractions.geojson: expected 8 features, got {len(feats)}")
+    if len(feats) != 12:
+        err(f"attractions.geojson: expected 12 features, got {len(feats)}")
     for f in feats:
         p = f.get("properties", {})
         st = p.get("status", {})
@@ -90,6 +90,10 @@ def check_images(names_geo: set[str]) -> None:
         "museum_of_art",
         "madame_tussauds",
         "aqua_luna",
+        "science_museum",
+        "history_museum",
+        "heritage_museum",
+        "star_ferry_attraction",
     }
     if keys != expected_ids:
         err(f"images.json id set mismatch: {keys ^ expected_ids}")
@@ -125,7 +129,7 @@ def main() -> int:
         for e in errors:
             print("  -", e)
         return 1
-    print("PASS — all 8 attractions, status codes, coordinates, and static files OK.")
+    print("PASS — all 12 attractions, status codes, coordinates, and static files OK.")
     return 0
 
 

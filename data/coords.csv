@@ -1,9 +1,13 @@
-id,name,name_zh,lon,lat,anchor_note
-disneyland,Hong Kong Disneyland,香港迪士尼乐园,114.04127,22.31304,
-ocean_park,Ocean Park Hong Kong,香港海洋公园,114.17590,22.24690,
-water_world,Water World Ocean Park,海洋公园水上乐园,114.17300,22.23740,
-peak_tram,The Peak Tram / Sky Terrace 428,山顶缆车 / 凌霄阁观景台 428,114.14997,22.27093,
-palace_museum,Hong Kong Palace Museum,香港故宫文化博物馆,114.15971,22.30456,
-museum_of_art,Hong Kong Museum of Art,香港艺术馆,114.17221,22.29384,
-madame_tussauds,Madame Tussauds Hong Kong,香港杜莎夫人蜡像馆,114.14997,22.27110,
-aqua_luna,Aqua Luna,张保仔号,114.16855,22.29350,Anchor point: Tsim Sha Tsui Public Pier No.1 (route start)
+id,name,name_zh,lon,lat,anchor_note,osm_type,osm_id,osm_url,display_name
+disneyland,Hong Kong Disneyland,香港迪士尼乐园,114.04098,22.31307,,way,377094298,https://www.openstreetmap.org/way/377094298,"香港迪士尼樂園 Hong Kong Disneyland, 神奇道 Magic Road, 大嶼山 Lantau, 離島區 Islands District, 新界 New Territories, 香港 Hong Kong"
+ocean_park,Ocean Park Hong Kong,香港海洋公园,114.17082,22.23477,,relation,3676813,https://www.openstreetmap.org/relation/3676813,"香港海洋公園 Ocean Park Hong Kong, 南朗山道 Nam Long Shan Road, 黃竹坑 Wong Chuk Hang, 南區 Southern District, 香港島 Hong Kong Island, 香港 Hong Kong"
+water_world,Water World Ocean Park,海洋公园水上乐园,114.16820,22.23586,,way,536527853,https://www.openstreetmap.org/way/536527853,"水上樂園 Water World, 海洋徑 Ocean Drive, 深水角 Sham Shui Kok, 大樹灣 Tai Shue Wan, 南區 Southern District, 香港島 Hong Kong Island, 香港 Hong Kong"
+peak_tram,The Peak Tram / Sky Terrace 428,山顶缆车 / 凌霄阁观景台 428,114.14999,22.27126,Upper terminus at The Peak Tower (Sky Terrace 428),way,143716612,https://www.openstreetmap.org/way/143716612,"凌霄閣 Peak Tower, 128 山頂道 Peak Road, 爐峰峽 Victoria Gap, 中西區 Central and Western District, 香港島 Hong Kong Island, 香港 Hong Kong"
+palace_museum,Hong Kong Palace Museum,香港故宫文化博物馆,114.15540,22.30165,,way,640750810,https://www.openstreetmap.org/way/640750810,"香港故宮文化博物館 Hong Kong Palace Museum, 8 博物館道 Museum Drive, 西九龍 West Kowloon, 油尖旺區 Yau Tsim Mong District, 九龍 Kowloon, 香港 Hong Kong"
+museum_of_art,Hong Kong Museum of Art,香港艺术馆,114.17203,22.29353,,node,10578103641,https://www.openstreetmap.org/node/10578103641,"香港藝術館 Hong Kong Museum of Art, 星光大道 Avenue of Stars, 尖沙咀 Tsim Sha Tsui, 油尖旺區 Yau Tsim Mong District, 九龍 Kowloon, 香港 Hong Kong"
+madame_tussauds,Madame Tussauds Hong Kong,香港杜莎夫人蜡像馆,114.14979,22.27120,Inside The Peak Tower,node,4837283334,https://www.openstreetmap.org/node/4837283334,"香港杜莎夫人蠟像館 Madame Tussauds Hong Kong, 芬梨道 Findlay Road, 爐峰峽 Victoria Gap, 中西區 Central and Western District, 香港島 Hong Kong Island, 香港 Hong Kong"
+aqua_luna,Aqua Luna,张保仔号,114.16799,22.29354,Anchor point: Tsim Sha Tsui Star Ferry Pier (route start),relation,14941144,https://www.openstreetmap.org/relation/14941144,"尖沙咀天星碼頭 Tsim Sha Tsui Star Ferry Pier, 梳士巴利道 Salisbury Road, 尖沙咀 Tsim Sha Tsui, 油尖旺區 Yau Tsim Mong District, 九龍 Kowloon, 香港 Hong Kong"
+science_museum,Hong Kong Science Museum,香港科学馆,114.17751,22.30102,Tsim Sha Tsui East — adjacent to Museum of History,way,,https://en.wikipedia.org/wiki/Hong_Kong_Science_Museum,"2 Science Museum Road, Tsim Sha Tsui East, Kowloon, Hong Kong"
+history_museum,Hong Kong Museum of History,香港历史博物馆,114.17760,22.30163,Tsim Sha Tsui East — adjacent to Science Museum,way,,https://en.wikipedia.org/wiki/Hong_Kong_Museum_of_History,"100 Chatham Road South, Tsim Sha Tsui East, Kowloon, Hong Kong"
+heritage_museum,Hong Kong Heritage Museum,香港文化博物馆,114.18540,22.37712,Sha Tin — beside Shing Mun River (LCSD-managed),way,,https://en.wikipedia.org/wiki/Hong_Kong_Heritage_Museum,"1 Man Lam Road, Sha Tin, New Territories, Hong Kong"
+star_ferry_attraction,Star Ferry,天星小轮,114.16799,22.29354,Tsim Sha Tsui Star Ferry Pier (route start; same anchor as transport layer),relation,14941144,https://www.openstreetmap.org/relation/14941144,"尖沙咀天星碼頭 Tsim Sha Tsui Star Ferry Pier, 梳士巴利道 Salisbury Road, 尖沙咀 Tsim Sha Tsui, 油尖旺區 Yau Tsim Mong District, 九龍 Kowloon, 香港 Hong Kong"

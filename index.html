@@ -49,14 +49,15 @@
         <div class="card-bar"><h2 id="q1-title">HK TC Warning Signal</h2></div>
         <div class="card-body">
           <p class="hint">
-            选择当前生效的热带气旋警告信号，下方三个面板将同步更新。
+            Pick the active TC signal; the map, list, and pictures update accordingly.
           </p>
           <div class="signal-tabs" role="tablist" aria-label="TC signal level">
             <button class="sig-btn" data-signal="T1" role="tab">
               <span class="sig-icon t1" aria-hidden="true">
-                <!-- T1 standby — circular bar -->
+                <!-- HKO No.1 Standby — upright "T" (top bar + downward stem) -->
                 <svg viewBox="0 0 40 40" width="40" height="40">
-                  <rect x="6" y="17" width="28" height="6" fill="currentColor" />
+                  <rect x="6" y="8" width="28" height="6" fill="currentColor" />
+                  <rect x="17" y="8" width="6" height="24" fill="currentColor" />
                 </svg>
               </span>
               <span class="sig-label">T1</span>
@@ -64,8 +65,10 @@
             </button>
             <button class="sig-btn" data-signal="T3" role="tab">
               <span class="sig-icon t3" aria-hidden="true">
+                <!-- HKO No.3 Strong Wind — inverted "T" (bottom bar + upward stem) -->
                 <svg viewBox="0 0 40 40" width="40" height="40">
-                  <polygon points="20,6 34,30 6,30" fill="currentColor" />
+                  <rect x="6" y="26" width="28" height="6" fill="currentColor" />
+                  <rect x="17" y="8" width="6" height="24" fill="currentColor" />
                 </svg>
               </span>
               <span class="sig-label">T3</span>
@@ -73,8 +76,9 @@
             </button>
             <button class="sig-btn" data-signal="T8" role="tab">
               <span class="sig-icon t8" aria-hidden="true">
+                <!-- HKO No.8 Gale/Storm — filled downward-pointing triangle (generic) -->
                 <svg viewBox="0 0 40 40" width="40" height="40">
-                  <polygon points="6,6 34,6 20,30" fill="currentColor" />
+                  <polygon points="6,8 34,8 20,34" fill="currentColor" />
                 </svg>
               </span>
               <span class="sig-label">T8</span>
@@ -82,8 +86,10 @@
             </button>
             <button class="sig-btn" data-signal="T9" role="tab">
               <span class="sig-icon t9" aria-hidden="true">
+                <!-- HKO No.9 Increasing Gale — diagonal X cross -->
                 <svg viewBox="0 0 40 40" width="40" height="40">
-                  <polygon points="20,6 34,20 20,34 6,20" fill="currentColor" />
+                  <line x1="8" y1="8" x2="32" y2="32" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
+                  <line x1="32" y1="8" x2="8" y2="32" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
                 </svg>
               </span>
               <span class="sig-label">T9</span>
@@ -91,37 +97,24 @@
             </button>
             <button class="sig-btn" data-signal="T10" role="tab">
               <span class="sig-icon t10" aria-hidden="true">
+                <!-- HKO No.10 Hurricane — upright plus sign -->
                 <svg viewBox="0 0 40 40" width="40" height="40">
-                  <line
-                    x1="8"
-                    y1="8"
-                    x2="32"
-                    y2="32"
-                    stroke="currentColor"
-                    stroke-width="6"
-                    stroke-linecap="round"
-                  />
-                  <line
-                    x1="32"
-                    y1="8"
-                    x2="8"
-                    y2="32"
-                    stroke="currentColor"
-                    stroke-width="6"
-                    stroke-linecap="round"
-                  />
+                  <rect x="6" y="17" width="28" height="6" fill="currentColor" />
+                  <rect x="17" y="6" width="6" height="28" fill="currentColor" />
                 </svg>
               </span>
               <span class="sig-label">T10</span>
               <span class="sig-name">Hurricane</span>
             </button>
           </div>
-          <div class="legend">
-            <span class="legend-title">Status legend ·</span>
-            <span class="dot open"></span> Open
-            <span class="dot outdoor"></span> Outdoor suspended
-            <span class="dot closing"></span> Closing
-            <span class="dot closed"></span> Closed
+          <div class="legend" aria-label="Map marker color legend">
+            <span class="legend-title">Impacted attractions by signal N ·</span>
+            <span><span class="dot t1"></span>1</span>
+            <span><span class="dot t3"></span>3</span>
+            <span><span class="dot t8"></span>8</span>
+            <span><span class="dot t9"></span>9</span>
+            <span><span class="dot t10"></span>10</span>
+            <span class="legend-ramp-label">severity →</span>
           </div>
         </div>
       </section>
@@ -166,22 +159,8 @@
     </main>
 
     <footer id="about" class="footer">
-      <div>
-        <strong>Academic demo</strong> · Data: 8 attractions × T1/T3/T8/T9/T10
-        from official operator pages (see CSV "Source" column). Images fetched
-        live from Wikipedia REST API with attribution. Basemap © OpenStreetMap
-        contributors, tiles © CartoDB.
-      </div>
-      <div>
-        Source ·
-        <a
-          href="https://github.com/"
-          id="repo-link"
-          target="_blank"
-          rel="noopener"
-          >GitHub repository ↗</a
-        >
-      </div>
+      <span>Academic demo · © OpenStreetMap contributors · tiles © CARTO · images via Wikipedia</span>
+      <a href="https://github.com/" id="repo-link" target="_blank" rel="noopener">GitHub ↗</a>
     </footer>
 
     <script

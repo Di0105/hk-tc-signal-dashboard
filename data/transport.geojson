@@ -1,0 +1,170 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1582,
+          22.2818
+        ]
+      },
+      "properties": {
+        "mode_id": "mtr_heavy_rail",
+        "category": "rail",
+        "mode_zh": "港铁重铁",
+        "mode_en": "MTR Heavy Rail",
+        "operator_zh": "香港铁路有限公司",
+        "operator_en": "MTR Corporation Limited",
+        "t1_policy": "Remains normal.",
+        "t3_policy": "Remains normal.",
+        "t8_policy": "Initially remains normal, frequency increased if necessary to enable passengers to return home as soon as possible. Trains and Light Rail will maintain a limited service with reduced frequency as storm gets closer. MTR Bus service will be suspended 3 hours after Signal 8 is issued. Service on open sections of the Railway, Light Rail and MTR Bus will be suspended immediately if Signal 9 or above is issued.",
+        "t9_policy": "Railway open sections: Service immediately suspended. Railway underground sections: limited service is maintained with limited frequency and longer travelling time. Stations will remain open wherever possible to provide shelter for affected passengers.",
+        "t10_policy": "Same as Signal 9 per official table (T9 and T10 share the same row in the operator's published policy).",
+        "anchor_lat": "22.2818",
+        "anchor_lon": "114.1582",
+        "anchor_note": "Anchor: Central Station (network representative point)",
+        "primary_source_url": "https://www.mtr.com.hk/en/customer/main/typhoon_readiness.html",
+        "primary_source_quote": "Initially remains normal, frequency increased if necessary to enable passengers to return home as soon as possible Trains and Light Rail will maintain a limited service with reduced frequency as storm gets closer MTR Bus service will be suspended 3 hours after Signal 8 is issued Service on open sections of the Railway, Light Rail and MTR Bus will be suspended immediately if Signal 9 or above is issued.",
+        "secondary_source_url": "https://my.weather.gov.hk/en/research_forum/files/RF2019_TD.pdf",
+        "secondary_source_quote": "coincidence of PT services disruption / suspension - suspension of most franchised bus services and MTR East Rail Line and Light Rail",
+        "verified_date": "2026-05-25",
+        "notes": "Primary = MTR operator's canonical typhoon page (full T1-T10 table). Secondary = HKO research-forum paper on Super Typhoon Mangkhut (2018) citing actual MTR East Rail Line and Light Rail suspension. Shared key tokens: 'MTR', 'Light Rail', 'suspension/suspended', 'Signal'. T9 and T10 share one row in MTR's official table; reproduced verbatim for both.",
+        "layer": "transport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16799,
+          22.29354
+        ]
+      },
+      "properties": {
+        "mode_id": "star_ferry",
+        "category": "ferry",
+        "mode_zh": "天星小轮",
+        "mode_en": "Star Ferry",
+        "operator_zh": "天星小轮有限公司",
+        "operator_en": "The Star Ferry Company Limited",
+        "t1_policy": "No specific T1 rule published on the official Special Announcement page.",
+        "t3_policy": "No specific T3 rule published on the official Special Announcement page.",
+        "t8_policy": "Star Ferry services between 'Tsim Sha Tsui - Central' and 'Tsim Sha Tsui - Wan Chai' will be suspended when Typhoon Signal No. 8 is hoisted.",
+        "t9_policy": "Same as T8 (services already suspended at T8 per the operator's Special Announcement).",
+        "t10_policy": "Same as T8 (services already suspended at T8 per the operator's Special Announcement).",
+        "anchor_lat": "22.29354",
+        "anchor_lon": "114.16799",
+        "anchor_note": "Anchor: Tsim Sha Tsui Star Ferry Pier",
+        "primary_source_url": "https://www.starferry.com.hk/en/node/897",
+        "primary_source_quote": "Typhoon Signal No. 8 is hoisted and Star Ferry services between \"Tsim Sha Tsui - Central\" and \"Tsim Sha Tsui - Wan Chai\" will be suspended. Passengers please pay close attention to weather broadcast and media announcement, the resumption of our ferry services will be announced in further notice.",
+        "secondary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2018/section3_5rpt.html",
+        "secondary_source_quote": "Sea, land and air transportation services were paralyzed on the day Mangkhut battered Hong Kong. ... Ferry services resumption was affected due to the damage of facilities at a number of ferry terminals.",
+        "verified_date": "2026-05-25",
+        "notes": "Primary = Star Ferry's Special Announcement page on its own corporate site. Secondary = HKO official Mangkhut report (2018) confirming territory-wide ferry suspension during T8/T9/T10. Shared key tokens: 'ferry', 'services', 'suspended/suspension'. T9/T10 inherit from T8 because the operator's policy threshold is already met at T8.",
+        "layer": "transport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1576,
+          22.2826
+        ]
+      },
+      "properties": {
+        "mode_id": "citybus",
+        "category": "bus",
+        "mode_zh": "城巴",
+        "mode_en": "Citybus",
+        "operator_zh": "城巴有限公司",
+        "operator_en": "Citybus Limited",
+        "t1_policy": "No specific T1 policy in HKO reports; bus services remain normal under T1.",
+        "t3_policy": "No specific T3 policy in HKO reports; bus services generally remain normal under T3.",
+        "t8_policy": "Operator does not publish an evergreen T8 page; HKO TC reports record that most franchised bus services were suspended during T8+. Decision authority rests with the operator on a per-event basis.",
+        "t9_policy": "Same as T8: HKO TC reports record territory-wide franchised-bus suspension at T9 (e.g., Mangkhut 2018 T9/T10 sequence).",
+        "t10_policy": "Same as T8: HKO TC reports record territory-wide franchised-bus suspension at T10 (e.g., Hato 2017 T10 with widespread road closures; Mangkhut 2018 T10 with most bus services suspended).",
+        "anchor_lat": "22.2826",
+        "anchor_lon": "114.1576",
+        "anchor_note": "Anchor: Central (representative downtown bus terminus)",
+        "primary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2018/section3_5rpt.html",
+        "primary_source_quote": "Sea, land and air transportation services were paralyzed on the day Mangkhut battered Hong Kong. Owing to fallen trees and flooding, parts of the major roads were still closed and public transports could not be fully resumed the next day. Most of the public bus services were suspended",
+        "secondary_source_url": "https://my.weather.gov.hk/en/research_forum/files/RF2019_TD.pdf",
+        "secondary_source_quote": "coincidence of PT services disruption / suspension - suspension of most franchised bus services and MTR East Rail Line and Light Rail",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = HKO 2018 Mangkhut TC report (event-descriptive policy; operator does not publish a standing T1-T10 page). SECONDARY = HKO 2019 research-forum PDF on TC public-transport disruption (explicitly names 'franchised bus services'). Shared key tokens: 'bus services', 'suspended/suspension'. Per user decision 2B, HKO TC report is the authoritative source where no operator standing page exists.",
+        "layer": "transport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1722,
+          22.2976
+        ]
+      },
+      "properties": {
+        "mode_id": "kmb",
+        "category": "bus",
+        "mode_zh": "九巴",
+        "mode_en": "Kowloon Motor Bus (KMB)",
+        "operator_zh": "九龙巴士（一九三三）有限公司",
+        "operator_en": "Kowloon Motor Bus Co. (1933) Ltd.",
+        "t1_policy": "No specific T1 policy in HKO reports; bus services remain normal under T1.",
+        "t3_policy": "No specific T3 policy in HKO reports; bus services generally remain normal under T3.",
+        "t8_policy": "Operator does not publish an evergreen T8 page; HKO TC reports record that most franchised bus services were suspended during T8+. Decision authority rests with the operator on a per-event basis.",
+        "t9_policy": "Same as T8: HKO TC reports record territory-wide franchised-bus suspension at T9.",
+        "t10_policy": "Same as T8: HKO TC reports record territory-wide franchised-bus suspension at T10 (e.g., Mangkhut 2018 T10 with most bus services suspended).",
+        "anchor_lat": "22.2976",
+        "anchor_lon": "114.1722",
+        "anchor_note": "Anchor: Tsim Sha Tsui (representative Kowloon bus terminus)",
+        "primary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2018/section3_5rpt.html",
+        "primary_source_quote": "Sea, land and air transportation services were paralyzed on the day Mangkhut battered Hong Kong. ... Most of the public bus services were suspended",
+        "secondary_source_url": "https://my.weather.gov.hk/en/research_forum/files/RF2019_TD.pdf",
+        "secondary_source_quote": "coincidence of PT services disruption / suspension - suspension of most franchised bus services and MTR East Rail Line and Light Rail",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = HKO 2018 Mangkhut TC report (territory-wide franchised-bus suspension at T10). SECONDARY = HKO 2019 research-forum PDF explicitly naming 'franchised bus services'. KMB is one of the two principal franchised-bus operators referenced in these sources (the other being Citybus). Same source pair as Citybus row by design: identical evidence base, distinct geographic anchor.",
+        "layer": "transport"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9185,
+          22.308
+        ]
+      },
+      "properties": {
+        "mode_id": "hkia",
+        "category": "air",
+        "mode_zh": "香港国际机场",
+        "mode_en": "Hong Kong International Airport (HKIA)",
+        "operator_zh": "香港机场管理局",
+        "operator_en": "Airport Authority Hong Kong",
+        "t1_policy": "Airport remains operational; flight decisions made by individual carriers.",
+        "t3_policy": "Airport remains operational; flight decisions made by individual carriers.",
+        "t8_policy": "Airport remains physically open but per HKO TC reports, significant numbers of flights are cancelled when T8 is hoisted (e.g., Pakhar 2017 T8: >670 flights cancelled or delayed and 50 diverted).",
+        "t9_policy": "Same as T8 escalating: HKO TC reports record large-scale cancellations at T9 (e.g., Koinu 2023 T9: at least 90 flights cancelled; passengers stranded at airport due to suspension of land transport).",
+        "t10_policy": "Extensive cancellations recorded in HKO TC reports for T10 events (e.g., Hato 2017 T10: more than 480 flights cancelled and 9 diverted; Mangkhut 2018 T10: 889 flights cancelled).",
+        "anchor_lat": "22.308",
+        "anchor_lon": "113.9185",
+        "anchor_note": "Anchor: HKIA passenger terminal complex",
+        "primary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2018/section3_5rpt.html",
+        "primary_source_quote": "889 flights were cancelled at the Hong Kong International Airport.",
+        "secondary_source_url": "https://www.weather.gov.hk/en/publica/tc/tc2017/section3_3rpt.html",
+        "secondary_source_quote": "More than 480 flights were cancelled and nine flights were diverted at the Hong Kong International Airport.",
+        "verified_date": "2026-05-25",
+        "notes": "PRIMARY = HKO 2018 Mangkhut TC report (T10 event, 889 cancellations). SECONDARY = HKO 2017 Hato TC report (T10 event, 480+ cancellations) — distinct year/event for cross-event corroboration. Shared key tokens: 'flights', 'cancelled', 'Hong Kong International Airport'. HKIA Airport Authority does not publish a standing T1-T10 policy because cancellation decisions are made by individual carriers; HKO TC reports are the authoritative cross-event evidence base.",
+        "layer": "transport"
+      }
+    }
+  ]
+}

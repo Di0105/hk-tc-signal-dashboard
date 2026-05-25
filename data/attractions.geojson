@@ -6,8 +6,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.04127,
-          22.31304
+          114.04098,
+          22.31307
         ]
       },
       "properties": {
@@ -17,6 +17,10 @@
         "anchor_note": "",
         "source": "https://www.hongkongdisneyland.com/guest-services/weather-tips/",
         "notes": "Under T8/T9/T10 or Extreme Conditions, ticket revisit or validity arrangements may apply. Fireworks / Momentous should be treated as outdoor entertainment.",
+        "osm_type": "way",
+        "osm_id": "377094298",
+        "osm_url": "https://www.openstreetmap.org/way/377094298",
+        "osm_display_name": "香港迪士尼樂園 Hong Kong Disneyland, 神奇道 Magic Road, 大嶼山 Lantau, 離島區 Islands District, 新界 New Territories, 香港 Hong Kong",
         "status": {
           "T1": "OUTDOOR_SUSPENDED",
           "T3": "OUTDOOR_SUSPENDED",
@@ -38,8 +42,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.1759,
-          22.2469
+          114.17082,
+          22.23477
         ]
       },
       "properties": {
@@ -49,6 +53,10 @@
         "anchor_note": "",
         "source": "https://www.oceanpark.com.hk/en/weather-arrangements",
         "notes": "Cable car service may be suspended depending on actual wind speed. Ticket/product arrangements per on-site or website notices.",
+        "osm_type": "relation",
+        "osm_id": "3676813",
+        "osm_url": "https://www.openstreetmap.org/relation/3676813",
+        "osm_display_name": "香港海洋公園 Ocean Park Hong Kong, 南朗山道 Nam Long Shan Road, 黃竹坑 Wong Chuk Hang, 南區 Southern District, 香港島 Hong Kong Island, 香港 Hong Kong",
         "status": {
           "T1": "OUTDOOR_SUSPENDED",
           "T3": "OUTDOOR_SUSPENDED",
@@ -70,8 +78,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.173,
-          22.2374
+          114.1682,
+          22.23586
         ]
       },
       "properties": {
@@ -81,6 +89,10 @@
         "anchor_note": "",
         "source": "https://waterworld.oceanpark.com.hk/en/weather-arrangements/",
         "notes": "Check the website or hotline (852) 3923 2323. Ticket arrangements announced if closed for the whole day.",
+        "osm_type": "way",
+        "osm_id": "536527853",
+        "osm_url": "https://www.openstreetmap.org/way/536527853",
+        "osm_display_name": "水上樂園 Water World, 海洋徑 Ocean Drive, 深水角 Sham Shui Kok, 大樹灣 Tai Shue Wan, 南區 Southern District, 香港島 Hong Kong Island, 香港 Hong Kong",
         "status": {
           "T1": "OUTDOOR_SUSPENDED",
           "T3": "OUTDOOR_SUSPENDED",
@@ -102,17 +114,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.14997,
-          22.27093
+          114.14999,
+          22.27126
         ]
       },
       "properties": {
         "id": "peak_tram",
         "name": "The Peak Tram / Sky Terrace 428",
         "name_zh": "山顶缆车 / 凌霄阁观景台 428",
-        "anchor_note": "",
+        "anchor_note": "Upper terminus at The Peak Tower (Sky Terrace 428)",
         "source": "https://www.thepeak.com.hk/en/faq",
         "notes": "Unused or partially used tickets may be exchanged at the ticket office within 30 days. View quality not guaranteed under adverse weather.",
+        "osm_type": "way",
+        "osm_id": "143716612",
+        "osm_url": "https://www.openstreetmap.org/way/143716612",
+        "osm_display_name": "凌霄閣 Peak Tower, 128 山頂道 Peak Road, 爐峰峽 Victoria Gap, 中西區 Central and Western District, 香港島 Hong Kong Island, 香港 Hong Kong",
         "status": {
           "T1": "OPEN",
           "T3": "OPEN",
@@ -134,8 +150,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.15971,
-          22.30456
+          114.1554,
+          22.30165
         ]
       },
       "properties": {
@@ -145,6 +161,10 @@
         "anchor_note": "",
         "source": "https://www.hkpm.org.hk/en/visit/plan-your-visit",
         "notes": "Unused timed tickets and some flex tickets may be extended by 60 days under specified closure arrangements.",
+        "osm_type": "way",
+        "osm_id": "640750810",
+        "osm_url": "https://www.openstreetmap.org/way/640750810",
+        "osm_display_name": "香港故宮文化博物館 Hong Kong Palace Museum, 8 博物館道 Museum Drive, 西九龍 West Kowloon, 油尖旺區 Yau Tsim Mong District, 九龍 Kowloon, 香港 Hong Kong",
         "status": {
           "T1": "OUTDOOR_SUSPENDED",
           "T3": "OUTDOOR_SUSPENDED",
@@ -166,8 +186,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.17221,
-          22.29384
+          114.17203,
+          22.29353
         ]
       },
       "properties": {
@@ -177,6 +197,10 @@
         "anchor_note": "",
         "source": "https://hk.art.museum/en/web/ma/visit/inclement-weather-special-arrangements.html",
         "notes": "Extreme Conditions: closed before opening; if already open, opening hours may be adjusted. Fee-charging cancelled programmes may be rescheduled or refunded.",
+        "osm_type": "node",
+        "osm_id": "10578103641",
+        "osm_url": "https://www.openstreetmap.org/node/10578103641",
+        "osm_display_name": "香港藝術館 Hong Kong Museum of Art, 星光大道 Avenue of Stars, 尖沙咀 Tsim Sha Tsui, 油尖旺區 Yau Tsim Mong District, 九龍 Kowloon, 香港 Hong Kong",
         "status": {
           "T1": "OPEN",
           "T3": "OUTDOOR_SUSPENDED",
@@ -198,17 +222,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.14997,
-          22.2711
+          114.14979,
+          22.2712
         ]
       },
       "properties": {
         "id": "madame_tussauds",
         "name": "Madame Tussauds Hong Kong",
         "name_zh": "香港杜莎夫人蜡像馆",
-        "anchor_note": "",
+        "anchor_note": "Inside The Peak Tower",
         "source": "https://www.madametussauds.com/hong-kong/en/plan-your-visit/before-you-visit/weather/",
         "notes": "The official weather page does not provide detailed refund rules.",
+        "osm_type": "node",
+        "osm_id": "4837283334",
+        "osm_url": "https://www.openstreetmap.org/node/4837283334",
+        "osm_display_name": "香港杜莎夫人蠟像館 Madame Tussauds Hong Kong, 芬梨道 Findlay Road, 爐峰峽 Victoria Gap, 中西區 Central and Western District, 香港島 Hong Kong Island, 香港 Hong Kong",
         "status": {
           "T1": "OPEN",
           "T3": "OPEN",
@@ -230,17 +258,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          114.16855,
-          22.2935
+          114.16799,
+          22.29354
         ]
       },
       "properties": {
         "id": "aqua_luna",
         "name": "Aqua Luna",
         "name_zh": "张保仔号",
-        "anchor_note": "Anchor point: Tsim Sha Tsui Public Pier No.1 (route start)",
+        "anchor_note": "Anchor point: Tsim Sha Tsui Star Ferry Pier (route start)",
         "source": "https://aqualuna.com.hk/faq/",
         "notes": "Guests may reschedule once at no additional charge within three months or receive a full refund.",
+        "osm_type": "relation",
+        "osm_id": "14941144",
+        "osm_url": "https://www.openstreetmap.org/relation/14941144",
+        "osm_display_name": "尖沙咀天星碼頭 Tsim Sha Tsui Star Ferry Pier, 梳士巴利道 Salisbury Road, 尖沙咀 Tsim Sha Tsui, 油尖旺區 Yau Tsim Mong District, 九龍 Kowloon, 香港 Hong Kong",
         "status": {
           "T1": "OPEN",
           "T3": "CLOSED",
@@ -254,6 +286,150 @@
           "T8": "No separate T8 clause is published in the retrieved FAQ; the cancellation trigger is already reached at Typhoon Signal No. 3.",
           "T9": "No separate T9 clause is published in the retrieved FAQ; the cancellation trigger is already reached at Typhoon Signal No. 3.",
           "T10": "No separate T10 clause is published in the retrieved FAQ; the cancellation trigger is already reached at Typhoon Signal No. 3."
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.17751,
+          22.30102
+        ]
+      },
+      "properties": {
+        "id": "science_museum",
+        "name": "Hong Kong Science Museum",
+        "name_zh": "香港科学馆",
+        "anchor_note": "Tsim Sha Tsui East — adjacent to Museum of History",
+        "source": "https://hk.science.museum/en/web/scm/visit/inclement-weather-special-arrangements.html",
+        "notes": "LCSD museum standard inclement-weather arrangement (same template as Hong Kong Museum of Art). Extreme Conditions: closed before opening; if open, hours may be adjusted.",
+        "osm_type": "way",
+        "osm_id": "",
+        "osm_url": "https://en.wikipedia.org/wiki/Hong_Kong_Science_Museum",
+        "osm_display_name": "2 Science Museum Road, Tsim Sha Tsui East, Kowloon, Hong Kong",
+        "status": {
+          "T1": "OPEN",
+          "T3": "OPEN",
+          "T8": "CLOSED",
+          "T9": "CLOSED",
+          "T10": "CLOSED"
+        },
+        "policy": {
+          "T1": "No specific T1 rule on the LCSD inclement-weather page.",
+          "T3": "If T8 is lowered to T3 or below at least three hours before closing and conditions allow, the museum may resume within two hours.",
+          "T8": "If in force before opening, the museum closes. If issued during opening hours, the museum closes. It may resume within two hours if the signal is lowered to T3 or below at least three hours before closing and conditions allow.",
+          "T9": "Same as T8.",
+          "T10": "Same as T8."
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1776,
+          22.30163
+        ]
+      },
+      "properties": {
+        "id": "history_museum",
+        "name": "Hong Kong Museum of History",
+        "name_zh": "香港历史博物馆",
+        "anchor_note": "Tsim Sha Tsui East — adjacent to Science Museum",
+        "source": "https://hk.history.museum/en/web/mh/visit/inclement-weather-special-arrangements.html",
+        "notes": "LCSD museum standard inclement-weather arrangement (same template as Hong Kong Museum of Art). Extreme Conditions: closed before opening; if open, hours may be adjusted.",
+        "osm_type": "way",
+        "osm_id": "",
+        "osm_url": "https://en.wikipedia.org/wiki/Hong_Kong_Museum_of_History",
+        "osm_display_name": "100 Chatham Road South, Tsim Sha Tsui East, Kowloon, Hong Kong",
+        "status": {
+          "T1": "OPEN",
+          "T3": "OPEN",
+          "T8": "CLOSED",
+          "T9": "CLOSED",
+          "T10": "CLOSED"
+        },
+        "policy": {
+          "T1": "No specific T1 rule on the LCSD inclement-weather page.",
+          "T3": "If T8 is lowered to T3 or below at least three hours before closing and conditions allow, the museum may resume within two hours.",
+          "T8": "If in force before opening, the museum closes. If issued during opening hours, the museum closes. It may resume within two hours if the signal is lowered to T3 or below at least three hours before closing and conditions allow.",
+          "T9": "Same as T8.",
+          "T10": "Same as T8."
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1854,
+          22.37712
+        ]
+      },
+      "properties": {
+        "id": "heritage_museum",
+        "name": "Hong Kong Heritage Museum",
+        "name_zh": "香港文化博物馆",
+        "anchor_note": "Sha Tin — beside Shing Mun River (LCSD-managed)",
+        "source": "https://www.heritagemuseum.gov.hk/en/web/hm/visit/inclement-weather-special-arrangements.html",
+        "notes": "LCSD museum standard inclement-weather arrangement (same template as Hong Kong Museum of Art). Extreme Conditions: closed before opening; if open, hours may be adjusted.",
+        "osm_type": "way",
+        "osm_id": "",
+        "osm_url": "https://en.wikipedia.org/wiki/Hong_Kong_Heritage_Museum",
+        "osm_display_name": "1 Man Lam Road, Sha Tin, New Territories, Hong Kong",
+        "status": {
+          "T1": "OPEN",
+          "T3": "OPEN",
+          "T8": "CLOSED",
+          "T9": "CLOSED",
+          "T10": "CLOSED"
+        },
+        "policy": {
+          "T1": "No specific T1 rule on the LCSD inclement-weather page.",
+          "T3": "If T8 is lowered to T3 or below at least three hours before closing and conditions allow, the museum may resume within two hours.",
+          "T8": "If in force before opening, the museum closes. If issued during opening hours, the museum closes. It may resume within two hours if the signal is lowered to T3 or below at least three hours before closing and conditions allow.",
+          "T9": "Same as T8.",
+          "T10": "Same as T8."
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.16799,
+          22.29354
+        ]
+      },
+      "properties": {
+        "id": "star_ferry_attraction",
+        "name": "Star Ferry",
+        "name_zh": "天星小轮",
+        "anchor_note": "Tsim Sha Tsui Star Ferry Pier (route start; same anchor as transport layer)",
+        "source": "https://www.starferry.com.hk/en/node/897",
+        "notes": "Operator's Special Announcement: resumption announced after T8 is lowered. Source cross-verified in transport.csv with HKO Mangkhut 2018 report.",
+        "osm_type": "relation",
+        "osm_id": "14941144",
+        "osm_url": "https://www.openstreetmap.org/relation/14941144",
+        "osm_display_name": "尖沙咀天星碼頭 Tsim Sha Tsui Star Ferry Pier, 梳士巴利道 Salisbury Road, 尖沙咀 Tsim Sha Tsui, 油尖旺區 Yau Tsim Mong District, 九龍 Kowloon, 香港 Hong Kong",
+        "status": {
+          "T1": "OPEN",
+          "T3": "OPEN",
+          "T8": "OPEN",
+          "T9": "OPEN",
+          "T10": "OPEN"
+        },
+        "policy": {
+          "T1": "Services operate normally under T1.",
+          "T3": "Services operate normally under T3.",
+          "T8": "Star Ferry services between 'Tsim Sha Tsui - Central' and 'Tsim Sha Tsui - Wan Chai' are suspended when Typhoon Signal No. 8 is hoisted.",
+          "T9": "Same as T8.",
+          "T10": "Same as T8."
         }
       }
     }

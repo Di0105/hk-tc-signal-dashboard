@@ -12,12 +12,14 @@
   --c-neg: #cf222e;
   --c-thead: #f6f8fa;
 
-  /* Signal ramp: deep green → red */
-  --c-t1: #1a7f37;
-  --c-t3: #7cb342;
-  --c-t8: #f4b400;
-  --c-t9: #e8590c;
-  --c-t10: #c62828;
+  /* Signal ramp: high-saturation, monotonically deepening green → red.
+     Used for: signal tabs (Q1), map markers (Q2), legend dots (Q1),
+     and kepu illustration (Q4). */
+  --c-t1: #22c55e;
+  --c-t3: #eab308;
+  --c-t8: #f97316;
+  --c-t9: #dc2626;
+  --c-t10: #7f1d1d;
 
   --radius: 6px;
   --shadow-sm: 0 1px 0 rgba(27, 31, 36, 0.04),
@@ -33,14 +35,19 @@ html,
 body {
   margin: 0;
   padding: 0;
+  height: 100%;
+  overflow: hidden;
 }
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
     "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
   background: var(--c-bg);
   color: var(--c-text);
-  font-size: 14px;
-  line-height: 1.5;
+  font-size: 13.5px;
+  line-height: 1.45;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
 }
 a {
   color: var(--c-link);
@@ -54,10 +61,11 @@ a:hover {
 .topbar {
   background: var(--c-primary);
   color: #fff;
-  padding: 12px 24px;
+  padding: 8px 18px;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex: 0 0 auto;
 }
 .brand {
   display: flex;
@@ -93,20 +101,30 @@ a:hover {
   text-decoration: underline;
 }
 
-/* ===== Grid ===== */
+/* ===== Grid — viewport-locked 2x2 ===== */
 .grid {
+  flex: 1 1 auto;
+  min-height: 0;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
-  grid-template-rows: minmax(280px, auto) minmax(420px, 1fr);
+  grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
   gap: var(--gap);
   padding: var(--gap);
-  max-width: 1600px;
+  max-width: 1800px;
+  width: 100%;
   margin: 0 auto;
+  box-sizing: border-box;
 }
 @media (max-width: 960px) {
+  html,
+  body {
+    overflow: auto;
+    height: auto;
+  }
   .grid {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto;
+    height: auto;
   }
 }
 
@@ -119,18 +137,21 @@ a:hover {
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  min-height: 0;
+  min-width: 0;
 }
 .card-bar {
   background: var(--c-primary);
   color: #fff;
-  padding: 10px 14px;
+  padding: 7px 12px;
   display: flex;
   align-items: baseline;
   gap: 10px;
+  flex: 0 0 auto;
 }
 .card-bar h2 {
   margin: 0;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.2px;
 }
@@ -140,17 +161,20 @@ a:hover {
   font-weight: 400;
 }
 .card-body {
-  padding: 14px;
-  flex: 1;
+  padding: 10px 12px;
+  flex: 1 1 auto;
   overflow: auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
 }
 .card-body.no-pad {
   padding: 0;
 }
 .hint {
-  margin: 0 0 12px;
+  margin: 0 0 8px;
   color: var(--c-text-muted);
-  font-size: 12.5px;
+  font-size: 12px;
 }
 
 /* ===== Q1: signal tabs ===== */
@@ -164,12 +188,12 @@ a:hover {
   background: #fff;
   border: 1px solid var(--c-border);
   border-radius: var(--radius);
-  padding: 10px 6px;
+  padding: 6px 4px;
   cursor: pointer;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
   transition: 120ms ease;
   color: var(--c-text);
 }
@@ -177,10 +201,14 @@ a:hover {
   border-color: var(--c-primary);
 }
 .sig-icon {
-  width: 40px;
-  height: 40px;
+  width: 32px;
+  height: 32px;
   display: grid;
   place-items: center;
+}
+.sig-icon svg {
+  width: 32px;
+  height: 32px;
 }
 .sig-icon.t1 {
   color: var(--c-t1);
@@ -259,24 +287,23 @@ a:hover {
   color: var(--c-text);
 }
 .dot {
-  width: 10px;
-  height: 10px;
+  width: 12px;
+  height: 12px;
   border-radius: 50%;
   display: inline-block;
   margin-right: 2px;
   vertical-align: middle;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08);
 }
-.dot.open {
-  background: var(--c-pos);
-}
-.dot.outdoor {
-  background: var(--c-t8);
-}
-.dot.closing {
-  background: var(--c-t9);
-}
-.dot.closed {
-  background: var(--c-neg);
+.dot.t1 { background: var(--c-t1); }
+.dot.t3 { background: var(--c-t3); }
+.dot.t8 { background: var(--c-t8); }
+.dot.t9 { background: var(--c-t9); }
+.dot.t10 { background: var(--c-t10); }
+.legend-ramp-label {
+  font-size: 11px;
+  color: var(--c-text-muted);
+  margin-left: 4px;
 }
 
 /* ===== Q2: map ===== */
@@ -382,12 +409,23 @@ a:hover {
 .att-meta a {
   color: var(--c-link);
 }
+.att-coord {
+  color: var(--c-text-muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+}
+.pop-prov {
+  margin-top: 6px;
+  font-size: 11.5px;
+  color: var(--c-text-muted);
+}
 
-/* ===== Q4: carousel ===== */
+/* ===== Q4: carousel — fills remaining card height ===== */
 .carousel {
   position: relative;
   width: 100%;
-  height: 240px;
+  flex: 1 1 auto;
+  min-height: 0;
   background: #f0f3f6;
   border: 1px solid var(--c-border);
   border-radius: var(--radius);
@@ -446,15 +484,199 @@ a:hover {
   color: var(--c-link);
 }
 
-/* ===== Footer ===== */
+/* ===== Footer — single line ===== */
 .footer {
-  padding: 16px 24px;
+  padding: 5px 18px;
   border-top: 1px solid var(--c-border);
-  font-size: 12px;
+  font-size: 11.5px;
   color: var(--c-text-muted);
   display: flex;
   justify-content: space-between;
-  flex-wrap: wrap;
+  align-items: center;
   gap: 12px;
   background: #fff;
+  flex: 0 0 auto;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* ===== Q3 empty state + Q4 signal kepu graphic ===== */
+.empty-state {
+  padding: 22px;
+  text-align: center;
+  color: var(--c-text-muted);
+  border: 1px dashed var(--c-border);
+  border-radius: var(--radius);
+  font-size: 12.5px;
+}
+.kepu {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-align: center;
+  padding: 18px;
+  box-sizing: border-box;
+}
+.kepu-icon {
+  width: 120px;
+  height: 120px;
+  display: grid;
+  place-items: center;
+}
+.kepu-icon svg {
+  width: 120px;
+  height: 120px;
+}
+/* Cumulative signal stack: T3 = T1+T3, T8 = T1+T3+T8, etc. */
+.kepu-stack {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.kepu-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  opacity: 0.42;
+  padding: 4px 6px;
+  border-radius: 8px;
+  transition: 180ms ease;
+}
+.kepu-step.current {
+  opacity: 1;
+  background: color-mix(in srgb, var(--step-color) 14%, transparent);
+  box-shadow: 0 0 0 2px var(--step-color);
+  padding: 10px 14px;
+}
+.kepu-step-icon {
+  display: grid;
+  place-items: center;
+}
+.kepu-step-icon svg {
+  width: 34px;
+  height: 34px;
+  display: block;
+}
+.kepu-step.current .kepu-step-icon svg {
+  width: 96px;
+  height: 96px;
+}
+.kepu-step-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--c-text-muted);
+  letter-spacing: 0.3px;
+}
+.kepu-step.current .kepu-step-label {
+  font-size: 14px;
+  color: var(--step-color);
+}
+.kepu-plus {
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--c-text-muted);
+  opacity: 0.7;
+  user-select: none;
+  padding: 0 2px;
+}
+.kepu-label {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.kepu-name {
+  font-size: 14px;
+  color: var(--c-text);
+}
+.kepu-def {
+  font-size: 12.5px;
+  color: var(--c-text-muted);
+  max-width: 460px;
+  line-height: 1.55;
+}
+#arrangement-list {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+
+/* ===== Leaflet layer-control overlay (Q2 map) =====
+   Always-visible top-right floating panel; signal-driven layers below. */
+.leaflet-control.layer-control {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 8px 10px;
+  font-size: 13px;
+  color: var(--c-text);
+  line-height: 1.4;
+  min-width: 150px;
+}
+.leaflet-control.layer-control .lc-title {
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--c-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: 4px;
+}
+.leaflet-control.layer-control label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  user-select: none;
+  padding: 2px 0;
+}
+.leaflet-control.layer-control input {
+  accent-color: var(--c-primary);
+  cursor: pointer;
+}
+.leaflet-control.layer-control .lc-count {
+  margin-left: auto;
+  color: var(--c-text-muted);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.transport-marker, .event-marker {
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2);
+}
+/* Transport: square-rounded to visually differ from circular attractions. */
+.transport-marker {
+  border-radius: 3px;
+}
+/* Event marker uses a diamond outline via rotation. */
+.event-marker {
+  transform: rotate(45deg);
+}
+.layer-popup { max-width: 320px; }
+.layer-popup h4 { margin: 0 0 4px; font-size: 14px; }
+.layer-popup .meta { font-size: 12px; color: var(--c-text-muted); margin-bottom: 6px; }
+.layer-popup .policies { font-size: 12px; line-height: 1.45; }
+.layer-popup a { color: var(--c-link); }
+.layer-popup .pop-thumb {
+  width: 100%;
+  max-height: 140px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin: 0 0 6px;
+  display: block;
+}
+.layer-popup .pop-status {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  color: #fff;
+  margin-bottom: 6px;
 }

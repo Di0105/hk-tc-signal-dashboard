@@ -112,6 +112,10 @@ def main() -> None:
                 "anchor_note": c.get("anchor_note", ""),
                 "source": row["Source"],
                 "notes": row["Notes"],
+                "osm_type": c.get("osm_type", ""),
+                "osm_id": c.get("osm_id", ""),
+                "osm_url": c.get("osm_url", ""),
+                "osm_display_name": c.get("display_name", ""),
                 "status": statuses,
                 "policy": {sig: row[sig] for sig in SIGNALS},
             }
